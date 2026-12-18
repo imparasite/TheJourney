@@ -88,7 +88,7 @@ export const profile = {
   quoteMeaning: "If it's an investment with no future, don't continue it.",
   quoteAuthor: "", // e.g. "— Monu" or leave empty
   photo: "/images/me.jpg",
-  photoAlt: "Portrait of Monu",
+  photoAlt: "Watercolor portrait of Monu, smiling, in a blue polo shirt",
   location: "", // optional, e.g. "<CITY>, India"
 };
 
